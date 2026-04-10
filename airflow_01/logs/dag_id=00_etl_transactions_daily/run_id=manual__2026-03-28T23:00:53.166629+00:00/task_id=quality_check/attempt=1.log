@@ -1,0 +1,16 @@
+{"timestamp":"2026-03-28T23:01:03.063210Z","level":"info","event":"Stats instance was created in PID 7 but accessed in PID 1977. Re-initializing.","logger":"airflow.stats","filename":"stats.py","lineno":57}
+{"timestamp":"2026-03-28T23:01:03.377115Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-03-28T23:01:03.377820Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/10_etl_transactions_daily.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-03-28T23:01:03.387767Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/10_etl_transactions_daily.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-03-28T23:01:03.410841Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2026-03-28T23:01:03.411106Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2026-03-28T23:01:03.411306Z","level":"info","event":"Current task name:quality_check","logger":"task.stdout"}
+{"timestamp":"2026-03-28T23:01:03.411501Z","level":"info","event":"Dag name:00_etl_transactions_daily","logger":"task.stdout"}
+{"timestamp":"2026-03-28T23:01:03.432014Z","level":"info","event":"Найдены ошибки: ['Quality check: найдены NULL transaction_id за 2026-03-21', 'Quality check: отрицательные amount за 2026-03-21', 'Quality check: дубликаты transaction_id за 2026-03-21']","logger":"task.stdout"}
+{"timestamp":"2026-03-28T23:01:03.434022Z","level":"warning","event":"Using Connection.get_connection_from_secrets from `airflow.models` is deprecated.Please use `get` on Connection from sdk(`airflow.sdk.Connection`) instead","category":"DeprecationWarning","filename":"/home/airflow/.local/lib/python3.12/site-packages/airflow/models/connection.py","lineno":498,"logger":"py.warnings"}
+{"timestamp":"2026-03-28T23:01:03.443968Z","level":"info","event":"Email alerting: attempt 1","logger":"airflow.utils.email","filename":"email.py","lineno":261}
+{"timestamp":"2026-03-28T23:01:03.799801Z","level":"info","event":"Sent an alert email to ['Katzcult@yandex.ru']","logger":"airflow.utils.email","filename":"email.py","lineno":272}
+{"timestamp":"2026-03-28T23:01:04.256928Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator","filename":"python.py","lineno":230}
+{"timestamp":"2026-03-28T23:01:04.272746Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2026-03-28T23:01:04.273025Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2026-03-28T23:01:04.273373Z","level":"info","event":"Task operator:<Task(PythonOperator): quality_check>","logger":"task.stdout"}

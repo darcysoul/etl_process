@@ -1,0 +1,39 @@
+{"timestamp":"2026-03-28T22:39:33.502281Z","level":"info","event":"Stats instance was created in PID 7 but accessed in PID 1516. Re-initializing.","logger":"airflow.stats","filename":"stats.py","lineno":57}
+{"timestamp":"2026-03-28T22:39:33.818934Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-03-28T22:39:33.819499Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/10_etl_transactions_daily.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-03-28T22:39:33.829876Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/10_etl_transactions_daily.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-03-28T22:39:33.851319Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2026-03-28T22:39:33.851625Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2026-03-28T22:39:33.851917Z","level":"info","event":"Current task name:load","logger":"task.stdout"}
+{"timestamp":"2026-03-28T22:39:33.852128Z","level":"info","event":"Dag name:00_etl_transactions_daily","logger":"task.stdout"}
+{"timestamp":"2026-03-28T22:39:33.877795Z","level":"info","event":"Сохранено: /opt/airflow/data/processed/transactions_2026-03-24_processed.csv (982 строк)","logger":"task.stdout"}
+{"timestamp":"2026-03-28T22:39:33.878235Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator","filename":"python.py","lineno":230}
+{"timestamp":"2026-03-28T22:39:33.893417Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2026-03-28T22:39:33.893785Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2026-03-28T22:39:33.894064Z","level":"info","event":"Task operator:<Task(PythonOperator): load>","logger":"task.stdout"}
+{"timestamp":"2026-03-28T22:55:29.316402Z","level":"info","event":"Stats instance was created in PID 7 but accessed in PID 1812. Re-initializing.","logger":"airflow.stats","filename":"stats.py","lineno":57}
+{"timestamp":"2026-03-28T22:55:29.643755Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-03-28T22:55:29.644723Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/10_etl_transactions_daily.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-03-28T22:55:29.655270Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/10_etl_transactions_daily.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-03-28T22:55:29.678952Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2026-03-28T22:55:29.679224Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2026-03-28T22:55:29.679413Z","level":"info","event":"Current task name:load","logger":"task.stdout"}
+{"timestamp":"2026-03-28T22:55:29.679588Z","level":"info","event":"Dag name:00_etl_transactions_daily","logger":"task.stdout"}
+{"timestamp":"2026-03-28T22:55:29.708205Z","level":"info","event":"Сохранено: /opt/airflow/data/processed/transactions_2026-03-24_processed.csv (982 строк)","logger":"task.stdout"}
+{"timestamp":"2026-03-28T22:55:29.708688Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator","filename":"python.py","lineno":230}
+{"timestamp":"2026-03-28T22:55:29.726803Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2026-03-28T22:55:29.727140Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2026-03-28T22:55:29.727403Z","level":"info","event":"Task operator:<Task(PythonOperator): load>","logger":"task.stdout"}
+{"timestamp":"2026-03-28T22:58:15.598325Z","level":"info","event":"Stats instance was created in PID 7 but accessed in PID 1905. Re-initializing.","logger":"airflow.stats","filename":"stats.py","lineno":57}
+{"timestamp":"2026-03-28T22:58:15.946446Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-03-28T22:58:15.947089Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/10_etl_transactions_daily.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-03-28T22:58:15.959008Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/10_etl_transactions_daily.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-03-28T22:58:15.979919Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2026-03-28T22:58:15.980201Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2026-03-28T22:58:15.980512Z","level":"info","event":"Current task name:load","logger":"task.stdout"}
+{"timestamp":"2026-03-28T22:58:15.980723Z","level":"info","event":"Dag name:00_etl_transactions_daily","logger":"task.stdout"}
+{"timestamp":"2026-03-28T22:58:16.003864Z","level":"info","event":"Сохранено: /opt/airflow/data/processed/transactions_2026-03-24_processed.csv (981 строк)","logger":"task.stdout"}
+{"timestamp":"2026-03-28T22:58:16.004330Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator","filename":"python.py","lineno":230}
+{"timestamp":"2026-03-28T22:58:16.020497Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2026-03-28T22:58:16.049656Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2026-03-28T22:58:16.050104Z","level":"info","event":"Task operator:<Task(PythonOperator): load>","logger":"task.stdout"}

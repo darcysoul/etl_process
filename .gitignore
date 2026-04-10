@@ -1,0 +1,6 @@
+**/.DS_Store
+**/.venv
+.env
+**/__pycache__/
+**/.mypy_cache__/
+./airflow_01/config/airflow.cfg

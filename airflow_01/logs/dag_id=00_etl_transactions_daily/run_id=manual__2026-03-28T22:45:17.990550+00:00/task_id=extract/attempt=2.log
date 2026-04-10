@@ -1,0 +1,12 @@
+{"timestamp":"2026-03-28T22:46:41.659623Z","level":"info","event":"Stats instance was created in PID 7 but accessed in PID 1660. Re-initializing.","logger":"airflow.stats","filename":"stats.py","lineno":57}
+{"timestamp":"2026-03-28T22:46:42.047922Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-03-28T22:46:42.049285Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/10_etl_transactions_daily.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-03-28T22:46:42.068885Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/10_etl_transactions_daily.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2026-03-28T22:46:42.097142Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2026-03-28T22:46:42.097530Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2026-03-28T22:46:42.097992Z","level":"info","event":"Current task name:extract","logger":"task.stdout"}
+{"timestamp":"2026-03-28T22:46:42.098312Z","level":"info","event":"Dag name:00_etl_transactions_daily","logger":"task.stdout"}
+{"timestamp":"2026-03-28T22:46:42.100086Z","level":"info","event":"Файл за дату 2026-03-12 не найден: /opt/airflow/data/raw/transactions_2026-03-12.csv — пропускаем DAG","logger":"task.stdout"}
+{"timestamp":"2026-03-28T22:46:42.102678Z","level":"warning","event":"Using Connection.get_connection_from_secrets from `airflow.models` is deprecated.Please use `get` on Connection from sdk(`airflow.sdk.Connection`) instead","category":"DeprecationWarning","filename":"/home/airflow/.local/lib/python3.12/site-packages/airflow/models/connection.py","lineno":498,"logger":"py.warnings"}
+{"timestamp":"2026-03-28T22:46:42.113450Z","level":"info","event":"Email alerting: attempt 1","logger":"airflow.utils.email","filename":"email.py","lineno":261}
+{"timestamp":"2026-03-28T22:46:42.761484Z","level":"info","event":"Sent an alert email to ['Katzcult@yandex.ru']","logger":"airflow.utils.email","filename":"email.py","lineno":272}
